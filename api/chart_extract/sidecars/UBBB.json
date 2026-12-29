@@ -1,0 +1,47 @@
+{
+  "icao": "UBBB",
+  "match": "^UBBB",
+  "page": 1,
+  "notes": "Human-verified sidecar for UBBB-ADC.pdf. Text labels on this chart are partly converted to outlined vector glyphs and are therefore not in the PDF text layer. Values here were read from the rendered chart at high zoom. No feature point is hand-placed: runway geometry is detected automatically and georeferenced from the printed DMS table; labels below are transferred to WGS84 by the fitted similarity transform.",
+  "variationDeg": 6.0,
+  "widthsM": {
+    "16/34": 60,
+    "17/35": 45
+  },
+  "surfaces": {
+    "16/34": "ASPHALT CONCRETE",
+    "17/35": "ASPHALT CONCRETE"
+  },
+  "headingsDeg": {
+    "16": 161,
+    "34": 341,
+    "17": 173,
+    "35": 353
+  },
+  "buildings": [
+    { "name": "TERMINAL 1", "page": [445.5, 415.5] },
+    { "name": "BAKU CARGO TERMINAL 1", "page": [254.5, 422.5] },
+    { "name": "BAKU CARGO TERMINAL 2", "page": [286.0, 428.5] },
+    { "name": "TECHNICAL BASE", "page": [353.0, 461.5] },
+    { "name": "TWR", "page": [237.5, 359.5] },
+    { "name": "HANGAR", "page": [467.5, 519.5] },
+    { "name": "HANGAR (WEST)", "page": [226.0, 566.0] }
+  ],
+  "aprons": [
+    { "name": "APRON A", "page": [444.5, 456.5] },
+    { "name": "APRON A", "page": [457.0, 377.5] },
+    { "name": "APRON B", "page": [367.0, 288.5] },
+    { "name": "APRON B", "page": [378.0, 310.5] },
+    { "name": "APRON B", "page": [387.5, 334.0] },
+    { "name": "APRON B", "page": [453.5, 319.0] },
+    { "name": "APRON C", "page": [300.6, 468.6] },
+    { "name": "APRON D", "page": [217.0, 562.6] },
+    { "name": "APRON E", "page": [300.0, 602.4] },
+    { "name": "APRON F", "page": [410.0, 463.4] },
+    { "name": "APRON G", "page": [442.9, 525.7] }
+  ],
+  "regions": {
+    "chart": [110, 130, 1010, 700],
+    "hotspots": [120, 150, 1000, 700]
+  }
+}

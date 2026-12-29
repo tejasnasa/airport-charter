@@ -1,0 +1,648 @@
+{
+  "airport": "UBBB",
+  "source": "UBBB-ADC.pdf",
+  "meta": {
+    "tool": "airport-charter extractor",
+    "version": "1.0.0",
+    "generatedAt": "2026-12-29T14:55:15+00:00",
+    "sidecarUsed": true,
+    "coordinateReferenceSystem": "WGS84 (EPSG:4326), [latitude, longitude]"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "size": [
+        1190.0,
+        841.0
+      ],
+      "status": "ok",
+      "georef": {
+        "scaleMPerPoint": 5.482,
+        "northRotationDeg": 249.29,
+        "rmsErrorM": 5.15,
+        "residualsM": [
+          3.92,
+          5.37,
+          3.46,
+          7.08
+        ],
+        "anchor": {
+          "lat": 40.47246806,
+          "lon": 50.04947014
+        },
+        "method": "similarity (shift + rotation + uniform scale, y-flip aware) fitted to printed runway threshold coordinates",
+        "controlPoints": [
+          {
+            "end": "34",
+            "page": [
+              311.65,
+              190.53
+            ],
+            "threshold": [
+              40.45591111,
+              50.04143333
+            ],
+            "residualM": 3.92
+          },
+          {
+            "end": "16",
+            "page": [
+              1037.13,
+              283.02
+            ],
+            "threshold": [
+              40.49098611,
+              50.03041389
+            ],
+            "residualM": 5.37
+          },
+          {
+            "end": "35",
+            "page": [
+              226.29,
+              517.73
+            ],
+            "threshold": [
+              40.45768333,
+              50.063225
+            ],
+            "residualM": 3.46
+          },
+          {
+            "end": "17",
+            "page": [
+              753.08,
+              709.22
+            ],
+            "threshold": [
+              40.48529167,
+              50.06280833
+            ],
+            "residualM": 7.08
+          }
+        ],
+        "runwayDetection": {
+          "source": "auto",
+          "stripsDetected": 2,
+          "printedVariationDeg": 6.0
+        }
+      },
+      "runways": [
+        {
+          "id": "16/34",
+          "lengthM": 4005,
+          "widthM": 60,
+          "surface": null,
+          "ends": [
+            {
+              "id": "16",
+              "headingDeg": 161.0,
+              "displacedThresholdM": 0.0,
+              "threshold": [
+                40.49098611,
+                50.03041389
+              ],
+              "page": [
+                1037.13,
+                283.02
+              ]
+            },
+            {
+              "id": "34",
+              "headingDeg": 341.0,
+              "displacedThresholdM": 0.0,
+              "threshold": [
+                40.45591111,
+                50.04143333
+              ],
+              "page": [
+                311.65,
+                190.53
+              ]
+            }
+          ],
+          "centreline": [
+            [
+              40.49098611,
+              50.03041389
+            ],
+            [
+              40.45591111,
+              50.04143333
+            ]
+          ],
+          "_meta": {
+            "physicalLengthM": 4005,
+            "source": "auto",
+            "stripPage": [
+              [
+                311.6468410591348,
+                190.5300532645626
+              ],
+              [
+                1037.133518342147,
+                283.01937836331257
+              ]
+            ],
+            "measuredWidthM": 76
+          }
+        },
+        {
+          "id": "17/35",
+          "lengthM": 3201,
+          "widthM": 45,
+          "surface": null,
+          "ends": [
+            {
+              "id": "17",
+              "headingDeg": 173.0,
+              "displacedThresholdM": 0.0,
+              "threshold": [
+                40.48529167,
+                50.06280833
+              ],
+              "page": [
+                753.08,
+                709.22
+              ]
+            },
+            {
+              "id": "35",
+              "headingDeg": 353.0,
+              "displacedThresholdM": 135.0,
+              "threshold": [
+                40.45768333,
+                50.063225
+              ],
+              "page": [
+                226.29,
+                517.73
+              ]
+            }
+          ],
+          "centreline": [
+            [
+              40.48529167,
+              50.06280833
+            ],
+            [
+              40.45646766980572,
+              50.06324334289145
+            ]
+          ],
+          "_meta": {
+            "dimLabel": "ASPHALT CONCRETE 3200X45",
+            "physicalLengthM": 3201,
+            "source": "auto",
+            "stripPage": [
+              [
+                203.09703607629078,
+                509.3031469505269
+              ],
+              [
+                753.0835169565232,
+                709.2216429426984
+              ]
+            ],
+            "measuredWidthM": 67
+          }
+        }
+      ],
+      "taxiways": {},
+      "stands": [],
+      "aprons": [
+        {
+          "name": "APRON A",
+          "point": [
+            40.4666646,
+            50.0545114
+          ],
+          "page": [
+            444.5,
+            456.5
+          ]
+        },
+        {
+          "name": "APRON A",
+          "point": [
+            40.4658626,
+            50.0494488
+          ],
+          "page": [
+            457.0,
+            377.5
+          ]
+        },
+        {
+          "name": "APRON B",
+          "point": [
+            40.4601528,
+            50.0461247
+          ],
+          "page": [
+            367.0,
+            288.5
+          ]
+        },
+        {
+          "name": "APRON B",
+          "point": [
+            40.4610449,
+            50.0472035
+          ],
+          "page": [
+            378.0,
+            310.5
+          ]
+        },
+        {
+          "name": "APRON B",
+          "point": [
+            40.4618938,
+            50.0484073
+          ],
+          "page": [
+            387.5,
+            334.0
+          ]
+        },
+        {
+          "name": "APRON B",
+          "point": [
+            40.4646796,
+            50.0459915
+          ],
+          "page": [
+            453.5,
+            319.0
+          ]
+        },
+        {
+          "name": "APRON C",
+          "point": [
+            40.4602309,
+            50.0585327
+          ],
+          "page": [
+            300.6,
+            468.6
+          ]
+        },
+        {
+          "name": "APRON D",
+          "point": [
+            40.4580115,
+            50.0661277
+          ],
+          "page": [
+            217.0,
+            562.6
+          ]
+        },
+        {
+          "name": "APRON E",
+          "point": [
+            40.4625391,
+            50.0666369
+          ],
+          "page": [
+            300.0,
+            602.4
+          ]
+        },
+        {
+          "name": "APRON F",
+          "point": [
+            40.4651919,
+            50.0557173
+          ],
+          "page": [
+            410.0,
+            463.4
+          ]
+        },
+        {
+          "name": "APRON G",
+          "point": [
+            40.4677988,
+            50.0587323
+          ],
+          "page": [
+            442.9,
+            525.7
+          ]
+        }
+      ],
+      "buildings": [
+        {
+          "name": "TERMINAL 1",
+          "source": "label sidecar",
+          "point": [
+            40.465995,
+            50.0520094
+          ],
+          "page": [
+            445.5,
+            415.5
+          ]
+        },
+        {
+          "name": "BAKU CARGO TERMINAL 1",
+          "source": "label sidecar",
+          "point": [
+            40.4572973,
+            50.0567991
+          ],
+          "page": [
+            254.5,
+            422.5
+          ]
+        },
+        {
+          "name": "BAKU CARGO TERMINAL 2",
+          "source": "label sidecar",
+          "point": [
+            40.4588566,
+            50.0564418
+          ],
+          "page": [
+            286.0,
+            428.5
+          ]
+        },
+        {
+          "name": "TECHNICAL BASE",
+          "source": "label sidecar",
+          "point": [
+            40.4625266,
+            50.0569055
+          ],
+          "page": [
+            353.0,
+            461.5
+          ]
+        },
+        {
+          "name": "TWR",
+          "source": "label sidecar",
+          "point": [
+            40.4554124,
+            50.0533783
+          ],
+          "page": [
+            237.5,
+            359.5
+          ]
+        },
+        {
+          "name": "HANGAR",
+          "source": "label sidecar",
+          "point": [
+            40.4688265,
+            50.057795
+          ],
+          "page": [
+            467.5,
+            519.5
+          ]
+        },
+        {
+          "name": "HANGAR (WEST)",
+          "source": "label sidecar",
+          "point": [
+            40.4584865,
+            50.0661276
+          ],
+          "page": [
+            226.0,
+            566.0
+          ]
+        }
+      ],
+      "hotSpots": [
+        {
+          "id": "HS1",
+          "label": "1",
+          "source": "text-digit",
+          "point": [
+            40.4743739,
+            50.0372899
+          ],
+          "page": [
+            684.78,
+            262.53
+          ]
+        },
+        {
+          "id": "HS2",
+          "label": "2",
+          "source": "text-digit",
+          "point": [
+            40.4684455,
+            50.0401832
+          ],
+          "page": [
+            556.63,
+            261.93
+          ]
+        },
+        {
+          "id": "HS3",
+          "label": "3",
+          "source": "text-digit",
+          "point": [
+            40.4647966,
+            50.0482109
+          ],
+          "page": [
+            443.57,
+            351.95
+          ]
+        },
+        {
+          "id": "HS4",
+          "label": "4",
+          "source": "text-digit",
+          "point": [
+            40.465474,
+            50.0492634
+          ],
+          "page": [
+            450.65,
+            372.03
+          ]
+        },
+        {
+          "id": "HS5",
+          "label": "5",
+          "source": "text-digit",
+          "point": [
+            40.4683105,
+            50.0509032
+          ],
+          "page": [
+            495.43,
+            416.08
+          ]
+        },
+        {
+          "id": "HS6",
+          "label": "6",
+          "source": "text-digit",
+          "point": [
+            40.4683909,
+            50.0533757
+          ],
+          "page": [
+            483.42,
+            452.43
+          ]
+        },
+        {
+          "id": "HS7",
+          "label": "7",
+          "source": "text-digit",
+          "point": [
+            40.4695872,
+            50.0606332
+          ],
+          "page": [
+            466.39,
+            566.02
+          ]
+        },
+        {
+          "id": "HS8",
+          "label": "8",
+          "source": "text-digit",
+          "point": [
+            40.4569337,
+            50.0644371
+          ],
+          "page": [
+            205.83,
+            530.42
+          ]
+        },
+        {
+          "id": "HS9",
+          "label": "9",
+          "source": "text-digit",
+          "point": [
+            40.4606256,
+            50.0485285
+          ],
+          "page": [
+            362.81,
+            326.67
+          ]
+        }
+      ],
+      "lights": [
+        {
+          "id": "PAPI-1",
+          "type": "PAPI",
+          "label": "PAPI 3°",
+          "source": "text",
+          "point": [
+            40.4593797,
+            50.0378422
+          ],
+          "page": [
+            397.66,
+            163.12
+          ]
+        },
+        {
+          "id": "PAPI-2",
+          "type": "PAPI",
+          "label": "PAPI 3°",
+          "source": "text",
+          "point": [
+            40.4868037,
+            50.029454
+          ],
+          "page": [
+            963.16,
+            238.19
+          ]
+        },
+        {
+          "id": "PAPI-3",
+          "type": "PAPI",
+          "label": "PAPI 3°",
+          "source": "text",
+          "point": [
+            40.4796698,
+            50.0638623
+          ],
+          "page": [
+            639.76,
+            684.97
+          ]
+        },
+        {
+          "id": "PAPI-4",
+          "type": "PAPI",
+          "label": "PAPI 3°",
+          "source": "text",
+          "point": [
+            40.4621646,
+            50.0643373
+          ],
+          "page": [
+            305.48,
+            566.44
+          ]
+        },
+        {
+          "id": "STOP_BAR-1",
+          "type": "STOP_BAR",
+          "label": "Stop bar",
+          "source": "text",
+          "point": [
+            40.4745126,
+            50.0617912
+          ],
+          "page": [
+            553.37,
+            618.06
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "layer": "taxiways",
+          "reason": "Taxiway centreline geometry is not extracted: the chart draws taxiways as layered pavement fills / generic line work without one named vector path per taxiway. Geometry was left out instead of being guessed.",
+          "detectedDesignators": [
+            "E",
+            "E2",
+            "G",
+            "H",
+            "H1",
+            "H2",
+            "H3",
+            "H4",
+            "J",
+            "K",
+            "L",
+            "M",
+            "M1",
+            "M2",
+            "N",
+            "N1",
+            "P",
+            "R",
+            "S",
+            "T"
+          ]
+        },
+        {
+          "layer": "stands",
+          "reason": "No stand numbers are present in the PDF text layer for this chart (they are drawn as outlined vector glyphs). Positions were not guessed."
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

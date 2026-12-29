@@ -1,0 +1,49 @@
+{
+  "icao": "VIDP",
+  "match": "^VIDP",
+  "page": 1,
+  "notes": "Human-verified sidecar for VIDP-ADC.pdf. The runway threshold coordinate table on this chart is drawn with outlined vector glyphs (not in the PDF text layer), so its printed values were transcribed at high zoom. Runway strip physical ends are page-coordinate hints for the algorithm, which computes displaced-threshold positions, labels ends from the printed headings and fit the similarity transform automatically. Hot spots, light labels, apron labels, stand numbers and building names are extracted from the PDF text layer, not from this file.",
+  "variationDeg": 0.4,
+  "headingsDeg": {
+    "09": 91,
+    "27": 271,
+    "10": 104,
+    "28": 284,
+    "11L": 103,
+    "29R": 283,
+    "11R": 103,
+    "29L": 283
+  },
+  "widthsM": {
+    "09/27": 45,
+    "10/28": 45,
+    "11L/29R": 45,
+    "11R/29L": 60
+  },
+  "surfaces": {
+    "09/27": "ASPHALT",
+    "10/28": "ASPHALT",
+    "11L/29R": "ASPHALT",
+    "11R/29L": "ASPHALT"
+  },
+  "runways": [
+    { "id": "09/27", "ends": [[400.0, 237.1], [817.5, 138.3]] },
+    { "id": "10/28", "ends": [[366.0, 306.1], [940.0, 300.4]] },
+    { "id": "11L/29R", "ends": [[238.8, 649.1], [824.6, 646.6]] },
+    { "id": "11R/29L", "ends": [[233.7, 712.0], [808.3, 697.4]] }
+  ],
+  "thresholds": [
+    { "end": "09", "strip": 0, "side": 0, "lat": 28.5705500, "lon": 77.0881333, "headingDeg": 91, "displacedM": 0 },
+    { "end": "27", "strip": 0, "side": 1, "lat": 28.5699278, "lon": 77.1153611, "headingDeg": 271, "displacedM": 151 },
+    { "end": "10", "strip": 1, "side": 0, "lat": 28.5672306, "lon": 77.0848722, "headingDeg": 104, "displacedM": 0 },
+    { "end": "28", "strip": 1, "side": 1, "lat": 28.5585361, "lon": 77.1225750, "headingDeg": 284, "displacedM": 0 },
+    { "end": "11L", "strip": 2, "side": 0, "lat": 28.5486944, "lon": 77.0748278, "headingDeg": 103, "displacedM": 670 },
+    { "end": "29R", "strip": 2, "side": 1, "lat": 28.5423056, "lon": 77.1046167, "headingDeg": 283, "displacedM": 730 },
+    { "end": "11R", "strip": 3, "side": 0, "lat": 28.5457944, "lon": 77.0719028, "headingDeg": 103, "displacedM": 645 },
+    { "end": "29L", "strip": 3, "side": 1, "lat": 28.5408444, "lon": 77.0949917, "headingDeg": 283, "displacedM": 1460 }
+  ],
+  "regions": {
+    "chart": [100, 120, 1080, 760],
+    "hotspots": [200, 140, 1060, 700]
+  }
+}

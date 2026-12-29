@@ -1,0 +1,3125 @@
+{
+  "airport": "VIDP",
+  "source": "VIDP-ADC.pdf",
+  "meta": {
+    "tool": "airport-charter extractor",
+    "version": "1.0.0",
+    "generatedAt": "2026-12-29T14:55:16+00:00",
+    "sidecarUsed": true,
+    "coordinateReferenceSystem": "WGS84 (EPSG:4326), [latitude, longitude]"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "size": [
+        1191.0,
+        842.0
+      ],
+      "status": "ok",
+      "georef": {
+        "scaleMPerPoint": 6.7244,
+        "northRotationDeg": 15.567,
+        "rmsErrorM": 132.33,
+        "residualsM": [
+          78.12,
+          73.04,
+          66.61,
+          27.35,
+          97.24,
+          237.36,
+          217.44,
+          101.95
+        ],
+        "anchor": {
+          "lat": 28.55548541,
+          "lon": 77.09466007
+        },
+        "method": "similarity (shift + rotation + uniform scale, y-flip aware) fitted to printed runway threshold coordinates",
+        "controlPoints": [
+          {
+            "end": "09",
+            "page": [
+              400.0,
+              237.1
+            ],
+            "threshold": [
+              28.57055,
+              77.0881333
+            ],
+            "residualM": 78.12
+          },
+          {
+            "end": "27",
+            "page": [
+              795.11,
+              143.6
+            ],
+            "threshold": [
+              28.5699278,
+              77.1153611
+            ],
+            "residualM": 73.04
+          },
+          {
+            "end": "10",
+            "page": [
+              366.0,
+              306.1
+            ],
+            "threshold": [
+              28.5672306,
+              77.0848722
+            ],
+            "residualM": 66.61
+          },
+          {
+            "end": "28",
+            "page": [
+              940.0,
+              300.4
+            ],
+            "threshold": [
+              28.5585361,
+              77.122575
+            ],
+            "residualM": 27.35
+          },
+          {
+            "end": "11L",
+            "page": [
+              328.0,
+              648.72
+            ],
+            "threshold": [
+              28.5486944,
+              77.0748278
+            ],
+            "residualM": 97.24
+          },
+          {
+            "end": "29R",
+            "page": [
+              727.41,
+              647.01
+            ],
+            "threshold": [
+              28.5423056,
+              77.1046167
+            ],
+            "residualM": 237.36
+          },
+          {
+            "end": "11R",
+            "page": [
+              317.36,
+              709.87
+            ],
+            "threshold": [
+              28.5457944,
+              77.0719028
+            ],
+            "residualM": 217.44
+          },
+          {
+            "end": "29L",
+            "page": [
+              618.94,
+              702.21
+            ],
+            "threshold": [
+              28.5408444,
+              77.0949917
+            ],
+            "residualM": 101.95
+          }
+        ],
+        "runwayDetection": {
+          "source": "sidecar",
+          "stripsDetected": 4,
+          "printedVariationDeg": 0.4
+        }
+      },
+      "runways": [
+        {
+          "id": "09/27",
+          "lengthM": 2816,
+          "widthM": 45,
+          "surface": "ASPHALT",
+          "ends": [
+            {
+              "id": "09",
+              "headingDeg": 91.0,
+              "displacedThresholdM": 0.0,
+              "threshold": [
+                28.57055,
+                77.0881333
+              ],
+              "page": [
+                400.0,
+                237.1
+              ]
+            },
+            {
+              "id": "27",
+              "headingDeg": 271.0,
+              "displacedThresholdM": 151.0,
+              "threshold": [
+                28.5699278,
+                77.1153611
+              ],
+              "page": [
+                795.11,
+                143.6
+              ]
+            }
+          ],
+          "centreline": [
+            [
+              28.57055,
+              77.0881333
+            ],
+            [
+              28.569892543822373,
+              77.11690414282822
+            ]
+          ],
+          "_meta": {
+            "physicalLengthM": 2816,
+            "source": "sidecar",
+            "stripPage": [
+              [
+                400.0,
+                237.1
+              ],
+              [
+                817.5,
+                138.3
+              ]
+            ]
+          }
+        },
+        {
+          "id": "10/28",
+          "lengthM": 3813,
+          "widthM": 45,
+          "surface": "ASPHALT",
+          "ends": [
+            {
+              "id": "10",
+              "headingDeg": 104.0,
+              "displacedThresholdM": 0.0,
+              "threshold": [
+                28.5672306,
+                77.0848722
+              ],
+              "page": [
+                366.0,
+                306.1
+              ]
+            },
+            {
+              "id": "28",
+              "headingDeg": 284.0,
+              "displacedThresholdM": 0.0,
+              "threshold": [
+                28.5585361,
+                77.122575
+              ],
+              "page": [
+                940.0,
+                300.4
+              ]
+            }
+          ],
+          "centreline": [
+            [
+              28.5672306,
+              77.0848722
+            ],
+            [
+              28.5585361,
+              77.122575
+            ]
+          ],
+          "_meta": {
+            "physicalLengthM": 3813,
+            "source": "sidecar",
+            "stripPage": [
+              [
+                366.0,
+                306.1
+              ],
+              [
+                940.0,
+                300.4
+              ]
+            ]
+          }
+        },
+        {
+          "id": "11L/29R",
+          "lengthM": 4400,
+          "widthM": 45,
+          "surface": "ASPHALT",
+          "ends": [
+            {
+              "id": "11L",
+              "headingDeg": 103.0,
+              "displacedThresholdM": 670.0,
+              "threshold": [
+                28.5486944,
+                77.0748278
+              ],
+              "page": [
+                328.0,
+                648.72
+              ]
+            },
+            {
+              "id": "29R",
+              "headingDeg": 283.0,
+              "displacedThresholdM": 730.0,
+              "threshold": [
+                28.5423056,
+                77.1046167
+              ],
+              "page": [
+                727.41,
+                647.01
+              ]
+            }
+          ],
+          "centreline": [
+            [
+              28.55012125269478,
+              77.06817528267187
+            ],
+            [
+              28.54075096798841,
+              77.11186452777608
+            ]
+          ],
+          "_meta": {
+            "physicalLengthM": 4400,
+            "source": "sidecar",
+            "stripPage": [
+              [
+                238.8,
+                649.1
+              ],
+              [
+                824.6,
+                646.6
+              ]
+            ]
+          }
+        },
+        {
+          "id": "11R/29L",
+          "lengthM": 4430,
+          "widthM": 60,
+          "surface": "ASPHALT",
+          "ends": [
+            {
+              "id": "11R",
+              "headingDeg": 103.0,
+              "displacedThresholdM": 645.0,
+              "threshold": [
+                28.5457944,
+                77.0719028
+              ],
+              "page": [
+                317.36,
+                709.87
+              ]
+            },
+            {
+              "id": "29L",
+              "headingDeg": 283.0,
+              "displacedThresholdM": 1460.0,
+              "threshold": [
+                28.5408444,
+                77.0949917
+              ],
+              "page": [
+                618.94,
+                702.21
+              ]
+            }
+          ],
+          "centreline": [
+            [
+              28.547167499465846,
+              77.06549867705581
+            ],
+            [
+              28.53773629661658,
+              77.10948717658924
+            ]
+          ],
+          "_meta": {
+            "physicalLengthM": 4430,
+            "source": "sidecar",
+            "stripPage": [
+              [
+                233.7,
+                712.0
+              ],
+              [
+                808.3,
+                697.4
+              ]
+            ]
+          }
+        }
+      ],
+      "taxiways": {},
+      "stands": [
+        {
+          "stand": "149B",
+          "apron": "APRON",
+          "source": "text",
+          "point": [
+            28.5633851,
+            77.1125293
+          ],
+          "page": [
+            777.15,
+            266.67
+          ]
+        },
+        {
+          "stand": "159",
+          "apron": "APRON",
+          "source": "text",
+          "point": [
+            28.5638513,
+            77.1106033
+          ],
+          "page": [
+            748.09,
+            266.79
+          ]
+        },
+        {
+          "stand": "165",
+          "apron": "APRON",
+          "source": "text",
+          "point": [
+            28.5642323,
+            77.1090542
+          ],
+          "page": [
+            724.69,
+            266.79
+          ]
+        },
+        {
+          "stand": "240",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5634453,
+            77.0856125
+          ],
+          "page": [
+            399.56,
+            370.83
+          ]
+        },
+        {
+          "stand": "241",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.56354,
+            77.0851971
+          ],
+          "page": [
+            393.32,
+            370.95
+          ]
+        },
+        {
+          "stand": "242",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5636507,
+            77.0847783
+          ],
+          "page": [
+            386.96,
+            370.83
+          ]
+        },
+        {
+          "stand": "243",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5640548,
+            77.0842124
+          ],
+          "page": [
+            377.24,
+            366.62
+          ]
+        },
+        {
+          "stand": "244",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5642206,
+            77.0834649
+          ],
+          "page": [
+            366.03,
+            366.91
+          ]
+        },
+        {
+          "stand": "245",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5644234,
+            77.0827329
+          ],
+          "page": [
+            354.87,
+            366.55
+          ]
+        },
+        {
+          "stand": "246",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5645049,
+            77.0819154
+          ],
+          "page": [
+            343.05,
+            368.45
+          ]
+        },
+        {
+          "stand": "A06",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5603208,
+            77.0825391
+          ],
+          "page": [
+            370.3,
+            432.44
+          ]
+        },
+        {
+          "stand": "A08",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5607814,
+            77.0821903
+          ],
+          "page": [
+            363.37,
+            426.49
+          ]
+        },
+        {
+          "stand": "A10",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5614984,
+            77.0818257
+          ],
+          "page": [
+            355.09,
+            416.53
+          ]
+        },
+        {
+          "stand": "A11",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5607538,
+            77.0809499
+          ],
+          "page": [
+            346.11,
+            431.77
+          ]
+        },
+        {
+          "stand": "A12",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5621387,
+            77.0813427
+          ],
+          "page": [
+            345.49,
+            408.25
+          ]
+        },
+        {
+          "stand": "A13",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5614182,
+            77.0804206
+          ],
+          "page": [
+            335.75,
+            423.29
+          ]
+        },
+        {
+          "stand": "A14",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5627995,
+            77.0809605
+          ],
+          "page": [
+            337.21,
+            399.25
+          ]
+        },
+        {
+          "stand": "R10",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.562366,
+            77.0840173
+          ],
+          "page": [
+            381.98,
+            394.2
+          ]
+        },
+        {
+          "stand": "R11",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5617282,
+            77.0841049
+          ],
+          "page": [
+            386.03,
+            403.98
+          ]
+        },
+        {
+          "stand": "R12",
+          "apron": "APRON 31",
+          "source": "text",
+          "point": [
+            28.5612983,
+            77.0843122
+          ],
+          "page": [
+            390.83,
+            410.0
+          ]
+        },
+        {
+          "stand": "A01",
+          "apron": "APRON 32",
+          "source": "text",
+          "point": [
+            28.5574932,
+            77.0820098
+          ],
+          "page": [
+            375.39,
+            479.4
+          ]
+        },
+        {
+          "stand": "A03",
+          "apron": "APRON 32",
+          "source": "text",
+          "point": [
+            28.5582635,
+            77.0822271
+          ],
+          "page": [
+            375.03,
+            466.32
+          ]
+        },
+        {
+          "stand": "A07",
+          "apron": "APRON 32",
+          "source": "text",
+          "point": [
+            28.5591568,
+            77.0818499
+          ],
+          "page": [
+            365.79,
+            453.61
+          ]
+        },
+        {
+          "stand": "A09",
+          "apron": "APRON 32",
+          "source": "text",
+          "point": [
+            28.5598756,
+            77.0814175
+          ],
+          "page": [
+            356.55,
+            443.89
+          ]
+        },
+        {
+          "stand": "B15",
+          "apron": "APRON 32",
+          "source": "text",
+          "point": [
+            28.5565365,
+            77.081129
+          ],
+          "page": [
+            367.27,
+            498.03
+          ]
+        },
+        {
+          "stand": "B17",
+          "apron": "APRON 32",
+          "source": "text",
+          "point": [
+            28.5561043,
+            77.0802789
+          ],
+          "page": [
+            357.27,
+            508.21
+          ]
+        },
+        {
+          "stand": "R01",
+          "apron": "APRON 32",
+          "source": "text",
+          "point": [
+            28.5593565,
+            77.0797648
+          ],
+          "page": [
+            335.67,
+            458.59
+          ]
+        },
+        {
+          "stand": "R02",
+          "apron": "APRON 32",
+          "source": "text",
+          "point": [
+            28.5586548,
+            77.0798571
+          ],
+          "page": [
+            340.07,
+            469.37
+          ]
+        },
+        {
+          "stand": "R03",
+          "apron": "APRON 32",
+          "source": "text",
+          "point": [
+            28.558075,
+            77.0795712
+          ],
+          "page": [
+            338.63,
+            479.69
+          ]
+        },
+        {
+          "stand": "R04",
+          "apron": "APRON 32",
+          "source": "text",
+          "point": [
+            28.557524,
+            77.0791122
+          ],
+          "page": [
+            334.63,
+            490.23
+          ]
+        },
+        {
+          "stand": "B18",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.555183,
+            77.0811305
+          ],
+          "page": [
+            373.28,
+            519.52
+          ]
+        },
+        {
+          "stand": "B19",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5557641,
+            77.0793529
+          ],
+          "page": [
+            345.79,
+            517.23
+          ]
+        },
+        {
+          "stand": "B20",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.554839,
+            77.0805988
+          ],
+          "page": [
+            367.35,
+            527.05
+          ]
+        },
+        {
+          "stand": "B21",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5553116,
+            77.0786107
+          ],
+          "page": [
+            337.39,
+            527.31
+          ]
+        },
+        {
+          "stand": "B22",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5544722,
+            77.07981
+          ],
+          "page": [
+            357.91,
+            535.96
+          ]
+        },
+        {
+          "stand": "B24",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5541178,
+            77.0790444
+          ],
+          "page": [
+            348.75,
+            544.57
+          ]
+        },
+        {
+          "stand": "B26",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5538692,
+            77.0782072
+          ],
+          "page": [
+            338.11,
+            551.79
+          ]
+        },
+        {
+          "stand": "C28",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5529329,
+            77.0821893
+          ],
+          "page": [
+            398.07,
+            551.11
+          ]
+        },
+        {
+          "stand": "C30",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5525748,
+            77.0814113
+          ],
+          "page": [
+            388.75,
+            559.83
+          ]
+        },
+        {
+          "stand": "C31",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5514378,
+            77.0820656
+          ],
+          "page": [
+            402.95,
+            575.33
+          ]
+        },
+        {
+          "stand": "C32",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5522148,
+            77.080653
+          ],
+          "page": [
+            379.71,
+            568.51
+          ]
+        },
+        {
+          "stand": "C33",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5510047,
+            77.0813985
+          ],
+          "page": [
+            395.52,
+            584.81
+          ]
+        },
+        {
+          "stand": "C34",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.5518319,
+            77.0798789
+          ],
+          "page": [
+            370.56,
+            577.61
+          ]
+        },
+        {
+          "stand": "C36",
+          "apron": "APRON 33",
+          "source": "text",
+          "point": [
+            28.551523,
+            77.0793802
+          ],
+          "page": [
+            364.93,
+            584.46
+          ]
+        },
+        {
+          "stand": "C27",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5521935,
+            77.0838791
+          ],
+          "page": [
+            425.03,
+            556.25
+          ]
+        },
+        {
+          "stand": "C29",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5518473,
+            77.0829768
+          ],
+          "page": [
+            413.91,
+            565.27
+          ]
+        },
+        {
+          "stand": "D37",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5525768,
+            77.0849934
+          ],
+          "page": [
+            438.96,
+            545.81
+          ]
+        },
+        {
+          "stand": "D39",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5524425,
+            77.0859697
+          ],
+          "page": [
+            453.24,
+            544.13
+          ]
+        },
+        {
+          "stand": "D41",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5520932,
+            77.0865555
+          ],
+          "page": [
+            462.99,
+            547.39
+          ]
+        },
+        {
+          "stand": "D43",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5514191,
+            77.0867563
+          ],
+          "page": [
+            468.79,
+            557.3
+          ]
+        },
+        {
+          "stand": "D45",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5510586,
+            77.086988
+          ],
+          "page": [
+            473.63,
+            562.12
+          ]
+        },
+        {
+          "stand": "D47",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5506837,
+            77.0872208
+          ],
+          "page": [
+            478.56,
+            567.17
+          ]
+        },
+        {
+          "stand": "D49",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5503251,
+            77.0874555
+          ],
+          "page": [
+            483.43,
+            571.94
+          ]
+        },
+        {
+          "stand": "R07",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5503546,
+            77.0848401
+          ],
+          "page": [
+            446.64,
+            581.69
+          ]
+        },
+        {
+          "stand": "R08",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5501315,
+            77.0856198
+          ],
+          "page": [
+            458.55,
+            582.19
+          ]
+        },
+        {
+          "stand": "R09",
+          "apron": "APRON 34",
+          "source": "text",
+          "point": [
+            28.5499844,
+            77.0864639
+          ],
+          "page": [
+            471.04,
+            581.23
+          ]
+        },
+        {
+          "stand": "D46",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5521296,
+            77.088169
+          ],
+          "page": [
+            485.45,
+            540.51
+          ]
+        },
+        {
+          "stand": "D48",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.551751,
+            77.0884134
+          ],
+          "page": [
+            490.55,
+            545.56
+          ]
+        },
+        {
+          "stand": "D50",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5513852,
+            77.088646
+          ],
+          "page": [
+            495.43,
+            550.46
+          ]
+        },
+        {
+          "stand": "D51",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5499598,
+            77.087737
+          ],
+          "page": [
+            488.99,
+            576.64
+          ]
+        },
+        {
+          "stand": "D52",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5510246,
+            77.0888776
+          ],
+          "page": [
+            500.27,
+            555.28
+          ]
+        },
+        {
+          "stand": "D53",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.549509,
+            77.087977
+          ],
+          "page": [
+            494.35,
+            582.86
+          ]
+        },
+        {
+          "stand": "D54",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5506567,
+            77.0891127
+          ],
+          "page": [
+            505.2,
+            560.21
+          ]
+        },
+        {
+          "stand": "D55",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5491235,
+            77.0882236
+          ],
+          "page": [
+            499.51,
+            588.02
+          ]
+        },
+        {
+          "stand": "D56",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5502889,
+            77.0893478
+          ],
+          "page": [
+            510.12,
+            565.13
+          ]
+        },
+        {
+          "stand": "D58",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5499254,
+            77.0895722
+          ],
+          "page": [
+            514.87,
+            570.02
+          ]
+        },
+        {
+          "stand": "D60",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5495379,
+            77.089821
+          ],
+          "page": [
+            520.07,
+            575.2
+          ]
+        },
+        {
+          "stand": "D62",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5491721,
+            77.0900535
+          ],
+          "page": [
+            524.95,
+            580.1
+          ]
+        },
+        {
+          "stand": "E64",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5519345,
+            77.089223
+          ],
+          "page": [
+            501.09,
+            539.49
+          ]
+        },
+        {
+          "stand": "E66",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5518173,
+            77.0896996
+          ],
+          "page": [
+            508.29,
+            539.49
+          ]
+        },
+        {
+          "stand": "E68",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5516634,
+            77.0901659
+          ],
+          "page": [
+            515.51,
+            540.11
+          ]
+        },
+        {
+          "stand": "E70",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5512958,
+            77.0904009
+          ],
+          "page": [
+            520.43,
+            545.03
+          ]
+        },
+        {
+          "stand": "E72",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5509281,
+            77.0906359
+          ],
+          "page": [
+            525.35,
+            549.95
+          ]
+        },
+        {
+          "stand": "E74",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5505608,
+            77.0908652
+          ],
+          "page": [
+            530.19,
+            554.88
+          ]
+        },
+        {
+          "stand": "E76",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.550193,
+            77.0911003
+          ],
+          "page": [
+            535.11,
+            559.81
+          ]
+        },
+        {
+          "stand": "E78",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5498271,
+            77.0913329
+          ],
+          "page": [
+            539.99,
+            564.71
+          ]
+        },
+        {
+          "stand": "E80",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5494576,
+            77.0915702
+          ],
+          "page": [
+            544.95,
+            569.65
+          ]
+        },
+        {
+          "stand": "E82",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.5490917,
+            77.0918028
+          ],
+          "page": [
+            549.83,
+            574.55
+          ]
+        },
+        {
+          "stand": "E84",
+          "apron": "APRON 35",
+          "source": "text",
+          "point": [
+            28.548724,
+            77.0920378
+          ],
+          "page": [
+            554.75,
+            579.47
+          ]
+        },
+        {
+          "stand": "201",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5603655,
+            77.0859968
+          ],
+          "page": [
+            418.57,
+            418.23
+          ]
+        },
+        {
+          "stand": "202",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5606016,
+            77.0866962
+          ],
+          "page": [
+            427.33,
+            411.75
+          ]
+        },
+        {
+          "stand": "203",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5612276,
+            77.0870393
+          ],
+          "page": [
+            429.37,
+            400.47
+          ]
+        },
+        {
+          "stand": "204",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5614681,
+            77.0876288
+          ],
+          "page": [
+            436.57,
+            394.35
+          ]
+        },
+        {
+          "stand": "205",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5613112,
+            77.0885123
+          ],
+          "page": [
+            449.65,
+            393.39
+          ]
+        },
+        {
+          "stand": "206",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5609058,
+            77.0886241
+          ],
+          "page": [
+            453.01,
+            399.39
+          ]
+        },
+        {
+          "stand": "207",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5603916,
+            77.0889327
+          ],
+          "page": [
+            459.61,
+            406.35
+          ]
+        },
+        {
+          "stand": "208",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5599116,
+            77.08861
+          ],
+          "page": [
+            457.21,
+            415.23
+          ]
+        },
+        {
+          "stand": "209",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5592558,
+            77.0884801
+          ],
+          "page": [
+            458.29,
+            426.15
+          ]
+        },
+        {
+          "stand": "210",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5585929,
+            77.088348
+          ],
+          "page": [
+            459.37,
+            437.19
+          ]
+        },
+        {
+          "stand": "211",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5582535,
+            77.0882837
+          ],
+          "page": [
+            459.97,
+            442.83
+          ]
+        },
+        {
+          "stand": "212",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5577798,
+            77.0891957
+          ],
+          "page": [
+            474.85,
+            446.79
+          ]
+        },
+        {
+          "stand": "213",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5581133,
+            77.0892839
+          ],
+          "page": [
+            474.61,
+            441.15
+          ]
+        },
+        {
+          "stand": "214",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5584999,
+            77.0893716
+          ],
+          "page": [
+            474.13,
+            434.67
+          ]
+        },
+        {
+          "stand": "215",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5589336,
+            77.0894828
+          ],
+          "page": [
+            473.77,
+            427.35
+          ]
+        },
+        {
+          "stand": "216",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5592999,
+            77.0895299
+          ],
+          "page": [
+            472.81,
+            421.35
+          ]
+        },
+        {
+          "stand": "217",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5597145,
+            77.0896264
+          ],
+          "page": [
+            472.33,
+            414.39
+          ]
+        },
+        {
+          "stand": "218",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5602083,
+            77.0897394
+          ],
+          "page": [
+            471.73,
+            406.11
+          ]
+        },
+        {
+          "stand": "224",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.561781,
+            77.0943415
+          ],
+          "page": [
+            529.29,
+            363.17
+          ]
+        },
+        {
+          "stand": "225",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5618663,
+            77.0939275
+          ],
+          "page": [
+            523.11,
+            363.43
+          ]
+        },
+        {
+          "stand": "226",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5620238,
+            77.0933826
+          ],
+          "page": [
+            514.77,
+            363.06
+          ]
+        },
+        {
+          "stand": "227",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5621186,
+            77.0929673
+          ],
+          "page": [
+            508.53,
+            363.17
+          ]
+        },
+        {
+          "stand": "228",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5622203,
+            77.0925542
+          ],
+          "page": [
+            502.29,
+            363.17
+          ]
+        },
+        {
+          "stand": "229",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5623291,
+            77.0921433
+          ],
+          "page": [
+            496.05,
+            363.05
+          ]
+        },
+        {
+          "stand": "230",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5624309,
+            77.0917302
+          ],
+          "page": [
+            489.81,
+            363.05
+          ]
+        },
+        {
+          "stand": "231",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5625699,
+            77.0911511
+          ],
+          "page": [
+            481.08,
+            363.1
+          ]
+        },
+        {
+          "stand": "232",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5625659,
+            77.0891534
+          ],
+          "page": [
+            453.09,
+            370.97
+          ]
+        },
+        {
+          "stand": "233",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5626606,
+            77.088738
+          ],
+          "page": [
+            446.85,
+            371.08
+          ]
+        },
+        {
+          "stand": "234",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5627621,
+            77.0883248
+          ],
+          "page": [
+            440.61,
+            371.09
+          ]
+        },
+        {
+          "stand": "235",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5628567,
+            77.0879097
+          ],
+          "page": [
+            434.37,
+            371.21
+          ]
+        },
+        {
+          "stand": "236",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5629514,
+            77.0874944
+          ],
+          "page": [
+            428.13,
+            371.32
+          ]
+        },
+        {
+          "stand": "237",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5630462,
+            77.087079
+          ],
+          "page": [
+            421.89,
+            371.44
+          ]
+        },
+        {
+          "stand": "238",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5631479,
+            77.0866659
+          ],
+          "page": [
+            415.65,
+            371.44
+          ]
+        },
+        {
+          "stand": "239",
+          "apron": "APRON II",
+          "source": "text",
+          "point": [
+            28.5632473,
+            77.0862532
+          ],
+          "page": [
+            409.42,
+            371.47
+          ]
+        },
+        {
+          "stand": "220",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5614023,
+            77.0959983
+          ],
+          "page": [
+            554.19,
+            362.71
+          ]
+        },
+        {
+          "stand": "221",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5614757,
+            77.0955808
+          ],
+          "page": [
+            548.01,
+            363.17
+          ]
+        },
+        {
+          "stand": "222",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5615775,
+            77.0951677
+          ],
+          "page": [
+            541.77,
+            363.17
+          ]
+        },
+        {
+          "stand": "223",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5616793,
+            77.0947546
+          ],
+          "page": [
+            535.53,
+            363.17
+          ]
+        },
+        {
+          "stand": "252",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5598101,
+            77.1026808
+          ],
+          "page": [
+            654.91,
+            361.89
+          ]
+        },
+        {
+          "stand": "253",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5600231,
+            77.101815
+          ],
+          "page": [
+            641.83,
+            361.89
+          ]
+        },
+        {
+          "stand": "254",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5603123,
+            77.1006393
+          ],
+          "page": [
+            624.07,
+            361.89
+          ]
+        },
+        {
+          "stand": "255",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5605096,
+            77.0998371
+          ],
+          "page": [
+            611.95,
+            361.89
+          ]
+        },
+        {
+          "stand": "256",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5608046,
+            77.0986376
+          ],
+          "page": [
+            593.83,
+            361.89
+          ]
+        },
+        {
+          "stand": "257",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5609942,
+            77.0978671
+          ],
+          "page": [
+            582.19,
+            361.89
+          ]
+        },
+        {
+          "stand": "260",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5570373,
+            77.1029532
+          ],
+          "page": [
+            670.99,
+            404.85
+          ]
+        },
+        {
+          "stand": "261",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5573566,
+            77.1016244
+          ],
+          "page": [
+            650.95,
+            404.97
+          ]
+        },
+        {
+          "stand": "262",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5575465,
+            77.1009139
+          ],
+          "page": [
+            640.15,
+            404.73
+          ]
+        },
+        {
+          "stand": "263",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5578705,
+            77.0995353
+          ],
+          "page": [
+            619.39,
+            404.97
+          ]
+        },
+        {
+          "stand": "264",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5580522,
+            77.0987964
+          ],
+          "page": [
+            608.23,
+            404.97
+          ]
+        },
+        {
+          "stand": "265",
+          "apron": "CARGO APRON",
+          "source": "text",
+          "point": [
+            28.5584741,
+            77.0973886
+          ],
+          "page": [
+            586.63,
+            403.77
+          ]
+        },
+        {
+          "stand": "133L",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5626399,
+            77.1175412
+          ],
+          "page": [
+            850.71,
+            258.93
+          ]
+        },
+        {
+          "stand": "133R",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5627593,
+            77.1171337
+          ],
+          "page": [
+            844.47,
+            258.62
+          ]
+        },
+        {
+          "stand": "134L",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5628361,
+            77.1167128
+          ],
+          "page": [
+            838.23,
+            259.05
+          ]
+        },
+        {
+          "stand": "134R",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5629485,
+            77.1163031
+          ],
+          "page": [
+            831.99,
+            258.86
+          ]
+        },
+        {
+          "stand": "135L",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5630323,
+            77.1158845
+          ],
+          "page": [
+            825.75,
+            259.17
+          ]
+        },
+        {
+          "stand": "135R",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5631447,
+            77.1154748
+          ],
+          "page": [
+            819.51,
+            258.98
+          ]
+        },
+        {
+          "stand": "136L",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5632285,
+            77.1150561
+          ],
+          "page": [
+            813.27,
+            259.29
+          ]
+        },
+        {
+          "stand": "136R",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5633409,
+            77.1146464
+          ],
+          "page": [
+            807.03,
+            259.1
+          ]
+        },
+        {
+          "stand": "137",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5634423,
+            77.1142333
+          ],
+          "page": [
+            800.79,
+            259.11
+          ]
+        },
+        {
+          "stand": "148",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5645031,
+            77.1127778
+          ],
+          "page": [
+            775.69,
+            247.95
+          ]
+        },
+        {
+          "stand": "149",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5641364,
+            77.1126707
+          ],
+          "page": [
+            775.81,
+            254.19
+          ]
+        },
+        {
+          "stand": "149A",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5637518,
+            77.1126364
+          ],
+          "page": [
+            777.03,
+            260.43
+          ]
+        },
+        {
+          "stand": "155",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5653141,
+            77.1110477
+          ],
+          "page": [
+            747.85,
+            241.83
+          ]
+        },
+        {
+          "stand": "156",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5649494,
+            77.1109326
+          ],
+          "page": [
+            747.85,
+            248.07
+          ]
+        },
+        {
+          "stand": "157",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5645827,
+            77.1108255
+          ],
+          "page": [
+            747.97,
+            254.31
+          ]
+        },
+        {
+          "stand": "158",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.564218,
+            77.1107104
+          ],
+          "page": [
+            747.97,
+            260.55
+          ]
+        },
+        {
+          "stand": "163L",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5653373,
+            77.1093556
+          ],
+          "page": [
+            724.03,
+            248.07
+          ]
+        },
+        {
+          "stand": "163R",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.565697,
+            77.1094908
+          ],
+          "page": [
+            724.34,
+            241.83
+          ]
+        },
+        {
+          "stand": "164L",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5646039,
+            77.1091414
+          ],
+          "page": [
+            724.27,
+            260.55
+          ]
+        },
+        {
+          "stand": "164R",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5649656,
+            77.1092686
+          ],
+          "page": [
+            724.46,
+            254.31
+          ]
+        },
+        {
+          "stand": "174",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5659804,
+            77.1083389
+          ],
+          "page": [
+            706.93,
+            241.83
+          ]
+        },
+        {
+          "stand": "175",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5656157,
+            77.1082238
+          ],
+          "page": [
+            706.93,
+            248.07
+          ]
+        },
+        {
+          "stand": "176",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.565249,
+            77.1081167
+          ],
+          "page": [
+            707.05,
+            254.31
+          ]
+        },
+        {
+          "stand": "177",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5648843,
+            77.1080016
+          ],
+          "page": [
+            707.05,
+            260.55
+          ]
+        },
+        {
+          "stand": "178",
+          "apron": null,
+          "source": "text",
+          "point": [
+            28.5645176,
+            77.1078944
+          ],
+          "page": [
+            707.17,
+            266.79
+          ]
+        }
+      ],
+      "aprons": [
+        {
+          "name": "CARGO APRON",
+          "point": [
+            28.5588668,
+            77.100661
+          ],
+          "page": [
+            630.77,
+            384.76
+          ]
+        },
+        {
+          "name": "APRON",
+          "point": [
+            28.5557506,
+            77.1086747
+          ],
+          "page": [
+            756.89,
+            402.94
+          ]
+        },
+        {
+          "name": "APRON II",
+          "point": [
+            28.5606796,
+            77.0878058
+          ],
+          "page": [
+            442.54,
+            406.18
+          ]
+        },
+        {
+          "name": "APRON 31",
+          "point": [
+            28.5617448,
+            77.0826459
+          ],
+          "page": [
+            365.5,
+            409.42
+          ]
+        },
+        {
+          "name": "APRON 32",
+          "point": [
+            28.5580886,
+            77.0809787
+          ],
+          "page": [
+            358.3,
+            473.98
+          ]
+        },
+        {
+          "name": "APRON 33",
+          "point": [
+            28.5532063,
+            77.0797365
+          ],
+          "page": [
+            362.48,
+            556.34
+          ]
+        },
+        {
+          "name": "APRON 35",
+          "point": [
+            28.5501875,
+            77.0902755
+          ],
+          "page": [
+            523.57,
+            563.11
+          ]
+        },
+        {
+          "name": "APRON 34",
+          "point": [
+            28.5510327,
+            77.0852668
+          ],
+          "page": [
+            449.62,
+            569.26
+          ]
+        },
+        {
+          "name": "GA APRON",
+          "point": [
+            28.5477425,
+            77.0965862
+          ],
+          "page": [
+            622.85,
+            577.29
+          ]
+        }
+      ],
+      "buildings": [
+        {
+          "name": "TWR N",
+          "source": "text",
+          "point": [
+            28.5699738,
+            77.1231614
+          ],
+          "page": [
+            897.06,
+            120.54
+          ]
+        },
+        {
+          "name": "HANGARS",
+          "source": "text",
+          "point": [
+            28.5672214,
+            77.1226041
+          ],
+          "page": [
+            901.42,
+            166.42
+          ]
+        },
+        {
+          "name": "TERMINAL 1",
+          "source": "text",
+          "point": [
+            28.5642103,
+            77.1201432
+          ],
+          "page": [
+            880.24,
+            223.83
+          ]
+        },
+        {
+          "name": "TWR M",
+          "source": "text",
+          "point": [
+            28.5690506,
+            77.0795551
+          ],
+          "page": [
+            289.86,
+            305.49
+          ]
+        },
+        {
+          "name": "CARGO",
+          "source": "text",
+          "point": [
+            28.5585117,
+            77.106991
+          ],
+          "page": [
+            721.07,
+            365.67
+          ]
+        },
+        {
+          "name": "CARGO TERMINAL",
+          "source": "text",
+          "point": [
+            28.5561596,
+            77.1063829
+          ],
+          "page": [
+            722.95,
+            405.39
+          ]
+        },
+        {
+          "name": "A-320 HANGARS",
+          "source": "text",
+          "point": [
+            28.554454,
+            77.1085551
+          ],
+          "page": [
+            760.95,
+            423.99
+          ]
+        },
+        {
+          "name": "TERMINAL 2",
+          "source": "text",
+          "point": [
+            28.5594318,
+            77.0870713
+          ],
+          "page": [
+            437.77,
+            428.86
+          ]
+        },
+        {
+          "name": "TOWER",
+          "source": "text",
+          "point": [
+            28.5548548,
+            77.0910383
+          ],
+          "page": [
+            513.62,
+            486.03
+          ]
+        },
+        {
+          "name": "TERMINAL 3",
+          "source": "text",
+          "point": [
+            28.555093,
+            77.0834167
+          ],
+          "page": [
+            405.73,
+            512.02
+          ]
+        },
+        {
+          "name": "GA TERMINAL",
+          "source": "text",
+          "point": [
+            28.5503874,
+            77.0988924
+          ],
+          "page": [
+            643.48,
+            526.29
+          ]
+        },
+        {
+          "name": "TWR S-2",
+          "source": "text",
+          "point": [
+            28.5394195,
+            77.1144452
+          ],
+          "page": [
+            910.01,
+            639.69
+          ]
+        },
+        {
+          "name": "TWR S-1",
+          "source": "text",
+          "point": [
+            28.5358765,
+            77.1136697
+          ],
+          "page": [
+            914.81,
+            698.97
+          ]
+        }
+      ],
+      "hotSpots": [
+        {
+          "id": "HS1",
+          "label": "HS 1",
+          "source": "text",
+          "point": [
+            28.5417451,
+            77.1076462
+          ],
+          "page": [
+            804.42,
+            629.32
+          ]
+        },
+        {
+          "id": "HS2",
+          "label": "HS 2",
+          "source": "text",
+          "point": [
+            28.5439249,
+            77.0988149
+          ],
+          "page": [
+            670.98,
+            629.2
+          ]
+        },
+        {
+          "id": "HS3",
+          "label": "HS 3",
+          "source": "text",
+          "point": [
+            28.5469712,
+            77.0850781
+          ],
+          "page": [
+            464.94,
+            634.48
+          ]
+        },
+        {
+          "id": "HS4",
+          "label": "HS 4",
+          "source": "text",
+          "point": [
+            28.5480681,
+            77.0812639
+          ],
+          "page": [
+            406.62,
+            631.96
+          ]
+        },
+        {
+          "id": "HS5",
+          "label": "HS 5",
+          "source": "text",
+          "point": [
+            28.5485721,
+            77.0793684
+          ],
+          "page": [
+            377.82,
+            631.36
+          ]
+        },
+        {
+          "id": "HS6",
+          "label": "HS 6",
+          "source": "text",
+          "point": [
+            28.5543259,
+            77.0732142
+          ],
+          "page": [
+            266.1,
+            564.04
+          ]
+        },
+        {
+          "id": "HS7",
+          "label": "HS 7",
+          "source": "text",
+          "point": [
+            28.5638566,
+            77.077086
+          ],
+          "page": [
+            278.22,
+            397.6
+          ]
+        },
+        {
+          "id": "HS8",
+          "label": "HS 8",
+          "source": "text",
+          "point": [
+            28.5668859,
+            77.0813633
+          ],
+          "page": [
+            324.78,
+            332.8
+          ]
+        },
+        {
+          "id": "HS9",
+          "label": "HS 9",
+          "source": "text",
+          "point": [
+            28.5699374,
+            77.093386
+          ],
+          "page": [
+            479.82,
+            237.4
+          ]
+        },
+        {
+          "id": "HS10",
+          "label": "HS 10",
+          "source": "text",
+          "point": [
+            28.5639274,
+            77.0888742
+          ],
+          "page": [
+            443.16,
+            350.44
+          ]
+        },
+        {
+          "id": "HS11",
+          "label": "HS 11",
+          "source": "text",
+          "point": [
+            28.5611433,
+            77.108121
+          ],
+          "page": [
+            725.28,
+            319.48
+          ]
+        },
+        {
+          "id": "HS12",
+          "label": "HS 12",
+          "source": "text",
+          "point": [
+            28.5554446,
+            77.1163556
+          ],
+          "page": [
+            865.92,
+            377.8
+          ]
+        },
+        {
+          "id": "HS13",
+          "label": "HS 13",
+          "source": "text",
+          "point": [
+            28.5680074,
+            77.1174261
+          ],
+          "page": [
+            825.36,
+            174.16
+          ]
+        },
+        {
+          "id": "HS14",
+          "label": "HS 14",
+          "source": "text",
+          "point": [
+            28.5621544,
+            77.1163164
+          ],
+          "page": [
+            835.69,
+            271.42
+          ]
+        },
+        {
+          "id": "HS15",
+          "label": "HS 15",
+          "source": "text",
+          "point": [
+            28.5679033,
+            77.0997505
+          ],
+          "page": [
+            578.04,
+            244.84
+          ]
+        },
+        {
+          "id": "HS16",
+          "label": "HS 16",
+          "source": "text",
+          "point": [
+            28.564446,
+            77.0956464
+          ],
+          "page": [
+            535.8,
+            315.76
+          ]
+        }
+      ],
+      "lights": [
+        {
+          "id": "PAPI-1",
+          "type": "PAPI",
+          "label": "PAPI 3°/73.93 ft",
+          "source": "text",
+          "point": [
+            28.5698748,
+            77.1124728
+          ],
+          "page": [
+            747.66,
+            163.85
+          ]
+        },
+        {
+          "id": "PAPI-2",
+          "type": "PAPI",
+          "label": "PAPI 3°/73.93 ft",
+          "source": "text",
+          "point": [
+            28.5715748,
+            77.0909931
+          ],
+          "page": [
+            439.03,
+            220.75
+          ]
+        },
+        {
+          "id": "PAPI-3",
+          "type": "PAPI",
+          "label": "PAPI 3°/ 68.18 ft",
+          "source": "text",
+          "point": [
+            28.5674983,
+            77.0881401
+          ],
+          "page": [
+            417.07,
+            296.61
+          ]
+        },
+        {
+          "id": "PAPI-4",
+          "type": "PAPI",
+          "label": "PAPI 3°/76.48 ft",
+          "source": "text",
+          "point": [
+            28.5594572,
+            77.1165913
+          ],
+          "page": [
+            851.47,
+            313.17
+          ]
+        },
+        {
+          "id": "PAPI-5",
+          "type": "PAPI",
+          "label": "PAPI 3°/69.95 ft",
+          "source": "text",
+          "point": [
+            28.5440308,
+            77.0758476
+          ],
+          "page": [
+            348.55,
+            717.21
+          ]
+        },
+        {
+          "id": "PAPI-6",
+          "type": "PAPI",
+          "label": "PAPI 3°/69.19 ft",
+          "source": "text",
+          "point": [
+            28.5407245,
+            77.0902729
+          ],
+          "page": [
+            565.39,
+            713.37
+          ]
+        },
+        {
+          "id": "PAPI-7",
+          "type": "PAPI",
+          "label": "PAPI 3°/69.95 ft",
+          "source": "text",
+          "point": [
+            28.5451047,
+            77.0761522
+          ],
+          "page": [
+            348.07,
+            698.97
+          ]
+        },
+        {
+          "id": "APPROACH_LIGHTS-1",
+          "type": "APPROACH_LIGHTS",
+          "label": "APPROACH LIGHTS",
+          "source": "text",
+          "point": [
+            28.5730796,
+            77.0840086
+          ],
+          "page": [
+            334.47,
+            224.13
+          ]
+        },
+        {
+          "id": "APPROACH_LIGHTS-2",
+          "type": "APPROACH_LIGHTS",
+          "label": "APPROACH LIGHTS",
+          "source": "text",
+          "point": [
+            28.5552799,
+            77.1307472
+          ],
+          "page": [
+            1068.39,
+            324.21
+          ]
+        },
+        {
+          "id": "APPROACH_LIGHTS-3",
+          "type": "APPROACH_LIGHTS",
+          "label": "APPROACH LIGHTS",
+          "source": "text",
+          "point": [
+            28.5381074,
+            77.1001444
+          ],
+          "page": [
+            715.35,
+            716.37
+          ]
+        },
+        {
+          "id": "APPROACH_LIGHTS-4",
+          "type": "APPROACH_LIGHTS",
+          "label": "APPROACH LIGHTS",
+          "source": "text",
+          "point": [
+            28.5457824,
+            77.0666983
+          ],
+          "page": [
+            212.55,
+            725.13
+          ]
+        },
+        {
+          "id": "APPROACH_LIGHTS-5",
+          "type": "APPROACH_LIGHTS",
+          "label": "APPROACH LIGHTS",
+          "source": "text",
+          "point": [
+            28.5673331,
+            77.0778725
+          ],
+          "page": [
+            273.87,
+            339.33
+          ]
+        },
+        {
+          "id": "PAPI-8",
+          "type": "PAPI",
+          "label": "PAPI 3°/64.19 ft",
+          "source": "text",
+          "point": [
+            28.548754,
+            77.0763107
+          ],
+          "page": [
+            334.15,
+            640.41
+          ]
+        },
+        {
+          "id": "APPROACH_LIGHTS-6",
+          "type": "APPROACH_LIGHTS",
+          "label": "APPROACH LIGHTS",
+          "source": "text",
+          "point": [
+            28.5484373,
+            77.0714542
+          ],
+          "page": [
+            267.47,
+            664.41
+          ]
+        },
+        {
+          "id": "PAPI-9",
+          "type": "PAPI",
+          "label": "PAPI 3°/64.19 ft",
+          "source": "text",
+          "point": [
+            28.5477101,
+            77.076007
+          ],
+          "page": [
+            334.51,
+            658.17
+          ]
+        },
+        {
+          "id": "PAPI-10",
+          "type": "PAPI",
+          "label": "PAPI 3°/64.19 ft",
+          "source": "text",
+          "point": [
+            28.542033,
+            77.1006243
+          ],
+          "page": [
+            704.71,
+            652.17
+          ]
+        },
+        {
+          "id": "APPROACH_LIGHTS-7",
+          "type": "APPROACH_LIGHTS",
+          "label": "APPROACH LIGHTS",
+          "source": "text",
+          "point": [
+            28.5408393,
+            77.1129456
+          ],
+          "page": [
+            882.71,
+            623.01
+          ]
+        }
+      ],
+      "missing": [
+        {
+          "layer": "taxiways",
+          "reason": "Taxiway centreline geometry is not extracted: the chart draws taxiways as layered pavement fills / generic line work without one named vector path per taxiway. Geometry was left out instead of being guessed.",
+          "detectedDesignators": [
+            "A",
+            "C",
+            "D",
+            "D6",
+            "D7",
+            "H1",
+            "H3",
+            "J2",
+            "J3",
+            "K",
+            "K1",
+            "K2",
+            "K3",
+            "K6",
+            "M",
+            "M1",
+            "N",
+            "P2",
+            "P6",
+            "P7",
+            "P8",
+            "P9",
+            "Q",
+            "R"
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
