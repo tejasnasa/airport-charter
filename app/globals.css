@@ -129,3 +129,14 @@
     @apply font-sans;
     }
 }
+.chart-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in oklch, var(--border) 65%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklch, var(--border) 65%, transparent) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
