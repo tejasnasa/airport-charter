@@ -4,7 +4,7 @@
   "meta": {
     "tool": "airport-charter extractor",
     "version": "1.0.0",
-    "generatedAt": "2026-12-29T14:55:15+00:00",
+    "generatedAt": "2026-12-29T15:00:01+00:00",
     "sidecarUsed": true,
     "coordinateReferenceSystem": "WGS84 (EPSG:4326), [latitude, longitude]"
   },
@@ -92,7 +92,7 @@
           "id": "16/34",
           "lengthM": 4005,
           "widthM": 60,
-          "surface": null,
+          "surface": "ASPHALT CONCRETE",
           "ends": [
             {
               "id": "16",
@@ -151,7 +151,7 @@
           "id": "17/35",
           "lengthM": 3201,
           "widthM": 45,
-          "surface": null,
+          "surface": "ASPHALT CONCRETE",
           "ends": [
             {
               "id": "17",

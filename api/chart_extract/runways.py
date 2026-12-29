@@ -385,7 +385,8 @@ def build_runways(
         rw.extra["stripPage"] = [list(strip.a), list(strip.b)]
         if strip.width_pt and georef.scale_m_per_pt:
             rw.extra["measuredWidthM"] = round(strip.width_pt * georef.scale_m_per_pt)
-        surface = sidecar.get("surfaces", {}).get(f"{t0.end}/{t1.end}")
+        surfaces = sidecar.get("surfaces", {})
+        surface = surfaces.get(f"{t0.end}/{t1.end}") or surfaces.get(f"{t1.end}/{t0.end}")
         if surface:
             rw.surface = surface
         runways.append(rw)
