@@ -8,7 +8,7 @@ The repository contains:
 - a **Python extractor** (`api/chart_extract/`, PyMuPDF + NumPy) that is also deployed as a **Vercel Python serverless function** at `api/extract.py`,
 - two precomputed result files for the supplied charts: `public/data/UBBB.json` and `public/data/VIDP.json`.
 
-Live site: _see the Vercel deployment URL in the repository description / latest deployment._
+Live site: **https://airport-charter.vercel.app** · repository: **https://github.com/tejasnasa/airport-charter**
 
 ---
 

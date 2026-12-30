@@ -172,7 +172,7 @@ export function AirportMap({ page, layers }: Props) {
         tiles.push(
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            key={`${tileZoom}/${wrapped}/${ty}`}
+            key={`${tileZoom}/${wrapped}/${ty}/${tx}`}
             src={`https://tile.openstreetmap.org/${tileZoom}/${wrapped}/${ty}.png`}
             alt=""
             draggable={false}
