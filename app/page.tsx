@@ -105,7 +105,7 @@ export default function Page() {
         {/* Hero */}
         <section className="chart-grid border-b border-border">
           <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1.35fr_1fr] lg:py-20">
-            <div>
+            <div className="min-w-0">
               <p className="font-mono text-[11px] tracking-[0.24em] text-primary uppercase">
                 AIP aerodrome charts · PDF → georeferenced JSON
               </p>
@@ -135,7 +135,7 @@ export default function Page() {
               </div>
             </div>
 
-            <div className="border border-border bg-card p-5 shadow-[6px_6px_0_0_color-mix(in_oklch,var(--foreground)_8%,transparent)]">
+            <div className="min-w-0 border border-border bg-card p-5 shadow-[6px_6px_0_0_color-mix(in_oklch,var(--foreground)_8%,transparent)]">
               <p className="font-mono text-[10px] tracking-[0.2em] text-muted-foreground uppercase">Pipeline briefing</p>
               <ol className="mt-4 flex flex-col gap-4">
                 {[
@@ -202,7 +202,7 @@ export default function Page() {
             </div>
 
             <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_1.1fr]">
-              <div>
+              <div className="min-w-0">
                 <h3 className="font-mono text-[11px] tracking-[0.2em] text-muted-foreground uppercase">
                   Known limits · reported, not hidden
                 </h3>
@@ -216,7 +216,7 @@ export default function Page() {
                 </div>
               </div>
 
-              <div id="api" className="border border-border bg-card p-5">
+              <div id="api" className="min-w-0 border border-border bg-card p-5">
                 <h3 className="font-mono text-[11px] tracking-[0.2em] text-muted-foreground uppercase">
                   HTTP API · mixed into this Next.js deployment
                 </h3>
